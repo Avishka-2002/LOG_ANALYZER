@@ -1,0 +1,7 @@
+[Unit]
+Description=Run LogSentinel CLI tool
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/youruser/LogSentinel
+ExecStart=/usr/bin/python3 src/sentinel.py

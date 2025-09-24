@@ -1,0 +1,11 @@
+ip,method,path,status,Source
+192.168.1.10,GET,/admin,403,NGINX
+192.168.1.11,POST,/login,500,NGINX
+192.168.1.12,GET,/dashboard,404,NGINX
+192.168.1.13,GET,/api/data,502,NGINX
+192.168.1.14,POST,/submit,503,NGINX
+127.0.0.1,GET,/internal,500,System
+127.0.0.2,POST,/status,404,System
+127.0.0.3,GET,/config,403,System
+127.0.0.4,PUT,/settings,500,System
+127.0.0.5,DELETE,/internal,401,System
