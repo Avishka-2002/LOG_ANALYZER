@@ -56,9 +56,9 @@ deactivate
 
 ```bash
 python src/sentinel.py \
-  --logfile logs/access.log \
-  --sysfile system/system_errors.xlsx \
-  --output output/final_report.csv
+  --logfile src/logs/access.log \
+  --sysfile src/system/system_errors.xlsx \
+  --output src/output/final_report.csv
 ```
 
 ### Output
